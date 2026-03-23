@@ -1,9 +1,5 @@
 
----
 
-## 🔹 2. `Installation.md`
-
-```markdown
 # ⚙️ Installation
 
 👉 Full guide:
