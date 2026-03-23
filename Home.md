@@ -3,14 +3,28 @@
 </p>
 
 <p align="center">
+
+
+<p align="center">
 Local-first AI Security Operations Platform  
 <br>
 Red/Blue Team • MCP-powered • Real tool execution
 </p>
 
+<p align="center">
+<strong>🔴 Real AI + Real Pentesting Tools</strong><br>
+No simulations. No mockups. Real execution.
+</p>
+
+<p align="center">
+<em>Built for learning, labs, and authorized security testing</em>
+</p>
+
 ---
 
-## 🎥 See it in action
+## 🎥 See RamiBot in action
+
+> Watch real security workflows powered by AI + Kali tools
 
 👉 [[Live-Demo]]
 
@@ -22,12 +36,14 @@ Red/Blue Team • MCP-powered • Real tool execution
 
 ---
 
-## ⚡ Quick Start
+## ⚡ Quick Start (2 minutes)
 
-1. Install Docker Desktop  
-2. Download RamiBot:  
-👉 https://github.com/RamiBotAI/ramibot/releases  
-3. Run the installer  
+1. Install Docker Desktop
+2. Download RamiBot
+   👉 https://github.com/RamiBotAI/ramibot/releases
+3. Run the installer
+
+> 💡 First launch builds Kali container automatically
 
 ---
 
@@ -35,34 +51,38 @@ Red/Blue Team • MCP-powered • Real tool execution
 
 RamiBot is not just a chatbot.
 
-It is a **structured security workflow engine** that connects:
+It is a **security workflow engine** that connects AI reasoning with real-world execution.
 
-- 🧠 AI reasoning  
-- ⚙️ Real pentesting tools (Kali via Docker)  
-- 🔗 MCP (Model Context Protocol)  
-- 🔴🔵 Red / Blue Team methodologies  
+Instead of just suggesting commands, RamiBot:
+
+* 🧠 Executes real pentesting tools
+* ⚙️ Follows structured Red/Blue methodologies
+* 🔗 Uses MCP to connect AI with real environments
+* 🧾 Produces evidence-based results
+
+👉 From idea → to real execution
 
 ---
 
 ## 🔥 Key Features
 
-- ⚙️ 47+ real pentesting tools  
-- 🧠 Multi-provider LLM (OpenAI, Claude, Ollama, LM Studio…)  
-- 🔗 MCP tool execution layer  
-- 🔴🔵 Red / Blue Team modes  
-- 🧾 Evidence-based reporting (anti-hallucination)  
+* ⚙️ 47+ real pentesting tools (Kali via Docker)
+* 🧠 Multi-provider LLM (OpenAI, Claude, Ollama, LM Studio…)
+* 🔗 MCP tool execution layer
+* 🔴🔵 Red / Blue Team modes
+* 🧾 Evidence-based reporting (anti-hallucination)
 
 ---
 
 ## 📚 Explore
 
-- [[Installation]]
-- [[Configuration]]
-- [[Tools]]
-- [[How-It-Works]]
-- [[FAQ]]
-- [[Troubleshooting]]
-- [[Live-Demo]]
+* [[Installation]]
+* [[Configuration]]
+* [[Tools]]
+* [[How-It-Works]]
+* [[FAQ]]
+* [[Troubleshooting]]
+* [[Live-Demo]]
 
 ---
 
@@ -70,8 +90,8 @@ It is a **structured security workflow engine** that connects:
 
 If you find RamiBot useful:
 
-- ⭐ Star the repo  
-- 🔁 Share it  
-- 🤝 Contribute  
+* ⭐ Star the repo
+* 🔁 Share it
+* 🤝 Contribute
 
 ---
