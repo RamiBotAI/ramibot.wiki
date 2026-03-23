@@ -29,3 +29,4 @@ with real tool execution via MCP
 - [[How-It-Works]]
 - [[FAQ]]
 - [[Troubleshooting]]
+- [[Live-Demo]]
